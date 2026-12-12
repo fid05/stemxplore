@@ -40,5 +40,5 @@ serviceAccountKey.json
 # Functions build output
 functions/lib/
 
-# Real signatures used on certificates - kept local only, not published
-public/certificate/signature-*.png
+# Real partner logos / signatures from the original programme - never publish
+public/certificate/

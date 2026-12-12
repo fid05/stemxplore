@@ -32,45 +32,24 @@ export default function CertificateTemplate({
         boxSizing: "border-box",
       }}
     >
-      {/* Top row — logos */}
-      <div style={{ display: "flex", justifyContent: "space-between", width: "100%" }}>
-        <div style={{ textAlign: "center", width: "45%" }}>
-          <div
-            style={{
-              fontSize: 22,
-              fontWeight: 700,
-              letterSpacing: 0.5,
-              marginBottom: 10,
-              fontFamily: "Arial, sans-serif",
-            }}
-          >
-            PROJECT CHAMPION
-          </div>
-          <img
-            src={asset(asset("/certificate/partner-logo-1.jpg"))}
-            alt="Partner"
-            crossOrigin="anonymous"
-            style={{ height: 150, objectFit: "contain", transform: "translateX(15px) translateY(-12px)" }}
-          />
-        </div>
-        <div style={{ textAlign: "center", width: "45%" }}>
-          <div
-            style={{
-              fontSize: 22,
-              fontWeight: 700,
-              letterSpacing: 0.5,
-              marginBottom: 10,
-              fontFamily: "Arial, sans-serif",
-            }}
-          >
-            IN COLLABORATION WITH
-          </div>
-          <img
-            src={asset(asset("/certificate/partner-logo-2.png"))}
-            alt="Partner"
-            crossOrigin="anonymous"
-            style={{ height: 62, objectFit: "contain", transform: "translateX(80px) translateY(27px)" }}
-          />
+      {/* Header — STEMXPLORE branding */}
+      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", width: "100%" }}>
+        <img
+          src={asset("/assets/logo_stemxplorer_black.png")}
+          alt="STEMXPLORE"
+          crossOrigin="anonymous"
+          style={{ height: 90, objectFit: "contain" }}
+        />
+        <div
+          style={{
+            fontSize: 22,
+            fontWeight: 700,
+            letterSpacing: 3,
+            marginTop: 18,
+            fontFamily: "Arial, sans-serif",
+          }}
+        >
+          CERTIFICATE OF ACHIEVEMENT
         </div>
       </div>
 
@@ -80,7 +59,7 @@ export default function CertificateTemplate({
           fontSize: 60,
           fontWeight: 800,
           color: "#C8102E",
-          marginTop: 70,
+          marginTop: 60,
           marginBottom: 46,
         }}
       >
@@ -136,49 +115,16 @@ export default function CertificateTemplate({
           fontFamily: "Georgia, serif",
         }}
       >
-        <div style={{ textAlign: "center", width: "46%" }}>
-          <img
-            src={asset(asset("/certificate/signature-1.png"))}
-            alt="Signature"
-            crossOrigin="anonymous"
-            // Signature images are not in the public repo; leave the space blank if missing.
-            onError={(e) => (e.currentTarget.style.visibility = "hidden")}
-            style={{ height: 56, objectFit: "contain", marginBottom: -4, transform: "translateX(90px)"}}
-          />
-          <div style={{ borderTop: "1.5px solid #1a1a1a", paddingTop: 6, fontSize: 15, fontWeight: 700 }}>
-            Programme Supervisor
+        {/* Generic sign-off lines (no real names or signatures in the public version) */}
+        {["Programme Supervisor", "Programme Leader"].map((title) => (
+          <div key={title} style={{ textAlign: "center", width: "46%" }}>
+            <div style={{ height: 56 }} />
+            <div style={{ borderTop: "1.5px solid #1a1a1a", paddingTop: 6, fontSize: 15, fontWeight: 700 }}>
+              {title}
+            </div>
+            <div style={{ fontSize: 13, lineHeight: 1.5, marginTop: 4 }}>STEMXPLORE</div>
           </div>
-          <div style={{ fontSize: 13, lineHeight: 1.5, marginTop: 4 }}>
-            Supervisor
-            <br />
-            Programme Office
-            <br />
-            Partner Organisation
-          </div>
-        </div>
-
-        <div style={{ textAlign: "center", width: "46%" }}>
-          <img
-            src={asset(asset("/certificate/signature-2.png"))}
-            alt="Signature"
-            crossOrigin="anonymous"
-            // Signature images are not in the public repo; leave the space blank if missing.
-            onError={(e) => (e.currentTarget.style.visibility = "hidden")}
-            style={{ height: 56, objectFit: "contain", marginBottom: -4, transform: "translateX(90px)"}}
-          />
-          <div style={{ borderTop: "1.5px solid #1a1a1a", paddingTop: 6, fontSize: 15, fontWeight: 700 }}>
-            Programme Leader
-          </div>
-          <div style={{ fontSize: 13, lineHeight: 1.5, marginTop: 4 }}>
-            Programme Leader
-            <br />
-            Programme Office
-            <br />
-            Partner Faculty
-            <br />
-            Partner University
-          </div>
-        </div>
+        ))}
       </div>
     </div>
   );

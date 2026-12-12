@@ -94,7 +94,7 @@ export default function SplashScreen({ ready, onDone }: { ready: boolean; onDone
         </svg>
       </div>
 
-      <img src={asset(asset("/assets/logo_stemxplorer_white.png"))} alt="STEMXPLORE" className="w-48 sm:w-60 mt-6 animate-pop-in" />
+      <img src={asset("/assets/logo_stemxplorer_white.png")} alt="STEMXPLORE" className="w-48 sm:w-60 mt-6 animate-pop-in" />
 
       {/* progress bar */}
       <div className="mt-6 w-56 sm:w-72 h-3 rounded-full bg-white/20 overflow-hidden">

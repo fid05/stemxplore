@@ -30,12 +30,12 @@ export default function Header({ isLanding = false }: HeaderProps) {
       >
         <div className="relative w-24 h-8 sm:w-36 sm:h-12 group-hover:animate-wiggle">
           <img
-            src={asset(asset("/assets/logo_stemxplorer_white.png"))}
+            src={asset("/assets/logo_stemxplorer_white.png")}
             alt="STEMXPLORER Logo"
             className="absolute inset-0 w-full h-full object-contain transition-opacity duration-300 group-hover:opacity-0"
           />
           <img
-            src={asset(asset("/assets/logo_stemxplorer_black.png"))}
+            src={asset("/assets/logo_stemxplorer_black.png")}
             alt="STEMXPLORER Logo Black"
             className="absolute inset-0 w-full h-full object-contain opacity-0 transition-opacity duration-300 group-hover:opacity-100"
           />

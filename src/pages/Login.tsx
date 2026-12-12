@@ -79,7 +79,7 @@ export default function Login() {
         <CardContent className="space-y-4">
           <div className="w-full flex justify-center">
   <img
-    src={asset(asset("/assets/logo_stemxplorer_black.png"))}
+    src={asset("/assets/logo_stemxplorer_black.png")}
     alt="STEMXPLORER Logo Black"
     className="w-56 object-contain"
   />

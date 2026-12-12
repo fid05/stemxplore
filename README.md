@@ -198,9 +198,7 @@ npm run lint
    firebase use --add
    firebase deploy --only firestore:rules,firestore:indexes,storage
    ```
-4. (Optional) Put the signature images used on certificates in `public/certificate/`
-   (`signature-1.png`, `signature-2.png`). They are not included in this repo.
-5. Add module documents to the `modules` collection (fields: `id`, `title`, `description`, `docUrl`, `slideUrl`, `thumbnail`, `activities`, `quiz.questions[]`).
+4. Add module documents to the `modules` collection (fields: `id`, `title`, `description`, `docUrl`, `slideUrl`, `thumbnail`, `activities`, `quiz.questions[]`).
 
 ---
 
