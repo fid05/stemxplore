@@ -38,6 +38,18 @@ The demo runs entirely in your browser: no sign-up needed and nothing is sent an
 
 ---
 
+## Feature tour
+
+| Live multiplayer quiz | Game lobby with room code |
+| --- | --- |
+| ![Live multiplayer quiz with scoreboard](docs/screenshots/game-play.png) | ![Game lobby](docs/screenshots/game-lobby.png) |
+| **Quiz results** | **Downloadable PDF certificate** |
+| ![Quiz result](docs/screenshots/quiz-result.png) | ![Certificate](docs/screenshots/certificate.png) |
+| **Student progress and game history** | **Teacher dashboard** |
+| ![Student progress](docs/screenshots/student-progress.png) | ![Teacher dashboard](docs/screenshots/teacher-dashboard.png) |
+
+---
+
 ## Highlights
 
 - ⚡ **Real-time multiplayer quiz game**, Kahoot-style: room codes, a live lobby, a synced 20-second timer and a live scoreboard, built on Firestore real-time listeners.
