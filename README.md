@@ -32,7 +32,9 @@ Learners explore Science, Technology, Engineering and Mathematics modules, take 
   <br /><sub>Fully responsive on phones</sub>
 </p>
 
-> **Live demo:** the hosted version has been taken offline. You can run it locally with your own Firebase project — see [Running it locally](#running-it-locally).
+### 🎮 [Try the live demo →](https://fid05.github.io/stemxplore/)
+
+The demo runs entirely in your browser: no sign-up needed and nothing is sent anywhere. You're signed in as a demo student, so you can take quizzes, earn a certificate, and play the multiplayer quiz against three computer players. Log in as the **Demo Teacher** to see the teacher dashboard. Videos and slides are only in the full version.
 
 ---
 
@@ -132,6 +134,7 @@ src/
     confetti.ts           Canvas confetti (no library)
     downloadCertificate.tsx  Certificate -> PDF
   hooks/                  useAuth, useRedirectIfLoggedIn, useReveal
+  demo/                   Demo mode: fake Firebase, sample data, computer players
   types/                  Shared TypeScript types
 docs/screenshots/         Images used in this README
 functions/src/index.ts    Cloud Function for the planned AI assistant (chatWithRick)
@@ -152,6 +155,17 @@ storage.rules             Storage security rules
 | `gameRooms/{roomId}` (+ `players/{uid}`) | Live game rooms |
 | `gameHistory/{id}` | Per-player result of finished games |
 | `teacherLinks/{teacherId_studentId}` | Teacher–student links (pending / approved) |
+
+---
+
+## How the demo works
+
+`npm run build:demo` builds the same app with Firebase swapped out (see [`vite.config.ts`](vite.config.ts)). The app imports `firebase/auth`, `firebase/firestore` and `firebase/storage` as usual, but in demo mode those imports point to small fake versions in [`src/demo/fake/`](src/demo/fake). They keep data in the visitor's `localStorage`, including real-time listeners. The app code itself is unchanged. [`src/demo/bots.ts`](src/demo/bots.ts) adds computer players that join game rooms and answer questions, and a GitHub Actions workflow publishes the demo to GitHub Pages on every push.
+
+```bash
+npm run dev:demo     # demo at http://localhost:5173/stemxplore/
+npm run build:demo   # demo build for GitHub Pages
+```
 
 ---
 

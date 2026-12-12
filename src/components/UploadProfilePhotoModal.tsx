@@ -1,3 +1,4 @@
+import { asset } from "@/lib/env";
 import { useAuth } from "@/hooks/useAuth";
 import { Button } from "./ui/button";
 import { DialogContent, DialogHeader, DialogTitle } from "./ui/dialog";
@@ -80,7 +81,7 @@ export default function UploadProfilePhotoModal({
         </DialogHeader>
         <div className="my-4 flex flex-col gap-4 items-center">
           <Avatar className="w-36 h-36 my-2">
-            <AvatarImage src={previewUrl || photoUrl || "/user-avatar.webp"} alt="Profile" className="object-cover" />
+            <AvatarImage src={previewUrl || photoUrl || asset("/user-avatar.webp")} alt="Profile" className="object-cover" />
           </Avatar>
           <div className="flex flex-col gap-2  w-full">
             <Button variant={"outline"} asChild>

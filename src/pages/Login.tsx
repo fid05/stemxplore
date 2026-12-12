@@ -1,4 +1,5 @@
 // src/pages/Login.tsx
+import { asset } from "@/lib/env";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -11,6 +12,13 @@ import { auth } from "@/lib/firebase";
 import { useAuth } from "@/hooks/useAuth";
 import { useRedirectIfLoggedIn } from "@/hooks/useRedirectIfLoggedIn";
 import { getSafeRedirect } from "@/lib/redirect";
+import { IS_DEMO } from "@/lib/env";
+
+// Demo build only: one-click sign-in accounts (see src/demo/seed.ts)
+const DEMO_ACCOUNTS = [
+  { label: "Demo Student", email: "student@demo.stemxplore" },
+  { label: "Demo Teacher", email: "teacher@demo.stemxplore" },
+];
 
 export default function Login() {
   const [searchParams] = useSearchParams();
@@ -37,6 +45,16 @@ export default function Login() {
     }
   }
 
+  const demoLogin = async (demoEmail: string) => {
+    setError("");
+    try {
+      await signInWithEmailAndPassword(auth, demoEmail, "demo1234");
+      navigate(redirectTo);
+    } catch {
+      setError("Demo login failed. Try \"Reset demo\" in the Demo mode badge.");
+    }
+  };
+
   const handleForgotPassword = async () => {
     setError("");
     setInfo("");
@@ -61,7 +79,7 @@ export default function Login() {
         <CardContent className="space-y-4">
           <div className="w-full flex justify-center">
   <img
-    src="/assets/logo_stemxplorer_black.png"
+    src={asset(asset("/assets/logo_stemxplorer_black.png"))}
     alt="STEMXPLORER Logo Black"
     className="w-56 object-contain"
   />
@@ -88,6 +106,24 @@ export default function Login() {
             <Button className="w-full cursor-pointer btn-primary mt-8">Sign In</Button>
             {error && <p className="text-red-500 text-sm">{error}</p>}
             {info && <p className="text-green-700 text-sm">{info}</p>}
+            {IS_DEMO && (
+              <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 text-left">
+                <div className="text-sm font-semibold text-amber-900 mb-2">✨ Try the demo in one click</div>
+                <div className="flex flex-col sm:flex-row gap-2">
+                  {DEMO_ACCOUNTS.map((a) => (
+                    <Button
+                      key={a.email}
+                      type="button"
+                      variant="outline"
+                      className="flex-1 cursor-pointer"
+                      onClick={() => demoLogin(a.email)}
+                    >
+                      {a.label}
+                    </Button>
+                  ))}
+                </div>
+              </div>
+            )}
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-0 justify-between items-center">
               <Link to={"/"} className="text-sm text-primary hover:underline flex gap-2 justify-center items-center">
                 <MoveLeft strokeWidth={1} />

@@ -1,5 +1,6 @@
 // src/pages/Landing.tsx
 
+import { asset } from "@/lib/env";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import TypewriterComponent from "typewriter-effect";
@@ -57,7 +58,7 @@ export default function Landing() {
       <div className="relative w-full h-dvh overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url('/assets/rose-petals.svg')` }}
+          style={{ backgroundImage: `url('${asset("/assets/rose-petals.svg")}')` }}
         />
         <div className="absolute inset-0 bg-black/10" />
 
@@ -178,7 +179,7 @@ export default function Landing() {
 
         <div className="flex-1 flex justify-center reveal">
           <img
-            src="/assets/working_person.webp"
+            src={asset(asset("/assets/working_person.webp"))}
             alt="working person"
             className="w-56 h-56 sm:w-80 sm:h-80 object-contain animate-float"
             loading="lazy"

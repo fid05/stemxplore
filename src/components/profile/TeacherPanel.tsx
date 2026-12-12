@@ -44,7 +44,8 @@ export default function TeacherPanel({ teacherId }: { teacherId: string }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [links]);
 
-  const inviteUrl = inviteCode ? `${window.location.origin}/invite/${inviteCode}` : "";
+  // BASE_URL keeps the link correct when the site lives in a sub-folder (GitHub Pages demo)
+  const inviteUrl = inviteCode ? `${window.location.origin}${import.meta.env.BASE_URL}invite/${inviteCode}` : "";
 
   const copyInvite = async () => {
     try {
@@ -141,7 +142,8 @@ export default function TeacherPanel({ teacherId }: { teacherId: string }) {
           <div className="flex flex-col gap-3">
             {approved.map((l) => {
               const p = progressById[l.studentId];
-              const inCycle = p ? p.completedCount % p.threshold : 0;
+              // Same rule as the student's Profile: exactly on a milestone (e.g. 5) shows a full bar
+              const inCycle = !p ? 0 : p.completedCount > 0 && p.completedCount % p.threshold === 0 ? p.threshold : p.completedCount % p.threshold;
               return (
                 <div key={l.id} className="border rounded-2xl p-4 text-left">
                   <div className="flex justify-between items-baseline gap-2 mb-2">

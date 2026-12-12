@@ -2,6 +2,7 @@ import './App.css'
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom'
 import { useCallback, useEffect, useState } from 'react'
 import SplashScreen from './components/SplashScreen'
+import DemoBanner from './components/DemoBanner'
 import { useAuth } from './hooks/useAuth'
 import { playPop } from './lib/sounds'
 import Login from './pages/Login'
@@ -59,7 +60,9 @@ function App() {
   }, [])
 
   return (
-    <Router>
+    // basename lets the app live in a sub-folder (GitHub Pages demo: /stemxplore/)
+    <Router basename={import.meta.env.BASE_URL.replace(/\/$/, "") || "/"}>
+      <DemoBanner />
       {showSplash && <SplashScreen ready={!loading} onDone={hideSplash} />}
       <Toaster richColors position="top-center" />
       <AnimatedRoutes />

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/env";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import EditProfileModal from "@/components/EditProfileModal";
@@ -182,7 +183,7 @@ export default function Profile() {
             )}
             <Avatar className="w-24 h-24 sm:w-32 sm:h-32 bg-gray-100 sm:mr-6 hover:shadow-xl group relative">
               <AvatarImage
-                src={profile?.photoUrl || "/user-avatar.webp"}
+                src={profile?.photoUrl || asset("/user-avatar.webp")}
                 className="object-cover"
                 onLoad={() => setPhotoLoaded(true)}
               />

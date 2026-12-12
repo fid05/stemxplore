@@ -1,4 +1,5 @@
 // src/components/ModuleCard.tsx
+import { asset } from "@/lib/env";
 import { Card, CardContent } from "@/components/ui/card";
 import { useAuth } from "@/hooks/useAuth";
 import { useState } from "react";
@@ -80,7 +81,7 @@ export function ModuleCard({
           ) : (
             // Placeholder when there's no thumbnail or it fails to load
             <div className="h-30 md:h-40 w-full rounded-md bg-gradient-to-br from-shiraz-500 to-shiraz-700 flex items-center justify-center">
-              <img src="/assets/logo_stemxplorer_white.png" alt="" className="w-28 opacity-80 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3" />
+              <img src={asset(asset("/assets/logo_stemxplorer_white.png"))} alt="" className="w-28 opacity-80 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-3" />
             </div>
           )}
         </div>

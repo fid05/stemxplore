@@ -1,0 +1,2249 @@
+[
+ {
+  "docId": "fJwCm7lnS2Ecb5w7CGzK",
+  "id": 1,
+  "title": "Energy on a Roller Coaster",
+  "description": "Measure how energy changes  at different points along a roller coaster track.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "What specifically determines the amount of Gravitational Potential Energy (GPE) a roller coaster car has at the top of a hill?",
+     "options": [
+      "The speed at which the car is moving",
+      "The height of the car and its mass",
+      "The amount of friction on the wheels",
+      "The length of the track behind the car"
+     ],
+     "answer": "The height of the car and its mass"
+    },
+    {
+     "question": "According to the video, what happens to energy as a coaster car plummets down the first drop?",
+     "answer": "GPE is converted into Kinetic Energy",
+     "options": [
+      "KE is transformed into GPE",
+      "The total energy of the system increases",
+      "GPE is converted into Kinetic Energy",
+      "Energy is created by the force of gravity"
+     ]
+    },
+    {
+     "answer": "The trade-off where energy is not lost but trades places",
+     "options": [
+      "The storage of air resistance during the ride",
+      "The maximum weight the track can support",
+      "The trade-off where energy is not lost but trades places",
+      "The fuel required to pull the car up the first hill"
+     ],
+     "question": "In the context of the roller coaster experiment, what is the 'Energy Tank' analogy used to describe?"
+    },
+    {
+     "answer": "Friction and air resistance convert some motion energy into heat",
+     "question": "Why is each subsequent hill on a real roller coaster typically shorter than the previous one?",
+     "options": [
+      "The mass of the car decreases as it travels",
+      "Gravity becomes weaker as the car moves along the track",
+      "To increase the Kinetic Energy for the end of the ride",
+      "Why is each subsequent hill on a real roller coaster typically shorter than the previous one?"
+     ]
+    },
+    {
+     "answer": "PocketLab G-Force sensor",
+     "options": [
+      "Coiled Measuring Tape",
+      "Digital Weighing Scale",
+      "Orange Curved Track",
+      "PocketLab G-Force sensor\n"
+     ],
+     "question": "Which piece of equipment in the lab is used to capture the velocity and displacement data of the coaster car?"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "hHNoJse9hRCigfADLdYG",
+  "id": 1,
+  "title": "Pengenalan Kepada PocketLab",
+  "description": "Pembentangan pengenalan kepada PocketLab, alat pengumpul data digital (data logger) yang digunakan dalam pendidikan STEM. Ia menerangkan apa itu PocketLab, cara penggunaannya, serta jenis sensor yang terdapat di dalamnya.",
+  "activities": "Pembentangan pengenalan kepada PocketLab, alat pengumpul data digital (data logger) yang digunakan dalam pendidikan STEM. Ia menerangkan apa itu PocketLab, cara penggunaannya, serta jenis sensor yang terdapat di dalamnya.",
+  "quiz": {
+   "questions": [
+    {
+     "answer": "Merekod data eksperimen secara digital",
+     "options": [
+      "Melukis gambar rajah",
+      "Merekod data secara manual",
+      "Merekod data eksperimen secara digital",
+      "Menyunting video sains"
+     ],
+     "question": "Apakah fungsi utama PocketLab?"
+    },
+    {
+     "answer": "Melalui sensor digital secara automatik",
+     "question": "Bagaimanakah PocketLab mengumpul data?",
+     "options": [
+      "Dengan menaip secara manual",
+      "Melalui sensor digital secara automatik",
+      "Dengan mengimbas kod bar",
+      "Melalui input suara"
+     ]
+    },
+    {
+     "options": [
+      "Mikroskop terbina dalam",
+      "Kalkulator skrin sentuh",
+      "Pelbagai sensor sains",
+      "Sambungan Smartboard sahaja"
+     ],
+     "question": "Ciri manakah yang terdapat dalam PocketLab?",
+     "answer": "Pelbagai sensor sains"
+    },
+    {
+     "answer": "Ia memudahkan pengumpulan data secara praktikal",
+     "question": "Mengapa PocketLab berguna dalam pendidikan STEM?",
+     "options": [
+      "Ia menjana kertas ujian",
+      "Ia memudahkan pengumpulan data secara praktikal",
+      "Ia menggantikan buku teks",
+      "Ia merakam video pembelajaran"
+     ]
+    },
+    {
+     "answer": "Hidupkan PocketLab dan sambungkan ke aplikasi",
+     "question": "Apakah langkah pertama dalam menggunakan PocketLab untuk eksperimen?",
+     "options": [
+      "Goncangkan peranti",
+      "Masukkan bahan kimia makmal",
+      "Hidupkan PocketLab dan sambungkan ke aplikasi",
+      "Masukkan kabel USB"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "xXE9AOjFKwuTDKp3usDS",
+  "id": 3,
+  "title": "Matching Graph using Voyager",
+  "description": "Recreate and analyze position vs. time graphs to uncover how motion is represented in real life.\n",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "Walking away from the sensor",
+      "Standing perfectly still",
+      "Walking toward the sensor",
+      "Walking at a constant high speed"
+     ],
+     "question": "According to the 'Decoding the Slope' chart, what does a negative slope represent in terms of physical motion?",
+     "answer": "Walking toward the sensor"
+    },
+    {
+     "options": [
+      "The student would be walking too slowly to be detected",
+      "The sensor cannot track motion that fast",
+      "Bluetooth 4.0 cannot transmit data at that frequency",
+      "They imply being in two places at the same time"
+     ],
+     "answer": "They imply being in two places at the same time",
+     "question": "Why are vertical lines considered 'impossible motions' on a position vs. time graph?"
+    },
+    {
+     "options": [
+      "Distance",
+      "Velocity",
+      "Acceleration",
+      "Signal Strength"
+     ],
+     "question": "What is the primary physical quantity represented by the steepness of the slope on a position vs. time graph?",
+     "answer": "Velocity"
+    },
+    {
+     "options": [
+      "Position in Meters (m)",
+      "Velocity in Meters per Second (m/s)",
+      "Time in Seconds (s)",
+      "Distance in Centimeters (cm)"
+     ],
+     "question": "In the 'Match Graphing' activity, what constitutes the x-axis of the graph interface?",
+     "answer": "Time in Seconds (s)"
+    },
+    {
+     "question": "Which technology does the PocketLab Voyager use to measure the student's distance during this activity?",
+     "options": [
+      "Mechanical String Encoder",
+      "GPS Tracking",
+      "Ultrasonic Sonar",
+      "Infrared Rangefinder"
+     ],
+     "answer": "Infrared Rangefinder"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "seLzDu7EhuuscdmVmdxp",
+  "id": 5,
+  "title": "Blue Origin NS29 - Creating Artificial Gravity",
+  "description": "Learn how Blue Origin’s New Shepard mission conducted experiments in artificial lunar gravity to uncover insights into motion, forces, and space exploration.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "According to the mission briefing, what is the scientific definition of free fall?",
+     "answer": "When the only force acting on an object is gravity.",
+     "options": [
+      "When an object reaches terminal velocity in the atmosphere.",
+      "When the only force acting on an object is gravity.",
+      "When an object is moving in a place with zero gravity.",
+      "When an object is floating perfectly still in deep space."
+     ]
+    },
+    {
+     "question": "What percentage of Earth's surface gravity do astronauts typically experience at the altitude of their orbit?",
+     "options": [
+      "About 50%",
+      "0%",
+      "About 10%",
+      "About 90%"
+     ],
+     "answer": "About 90%"
+    },
+    {
+     "options": [
+      "By generating a magnetic field that pulls on space suits.",
+      "By using centrifugal force to push passengers toward the outer wall.",
+      "By releasing compressed air from the central hub.",
+      "By using solar arrays to attract objects to the center."
+     ],
+     "answer": "By using centrifugal force to push passengers toward the outer wall.",
+     "question": "How does a rotating spacecraft create 'artificial gravity' for its passengers?"
+    },
+    {
+     "question": "What is the 'Free Fall Paradox' explained in the source material?",
+     "answer": "Weightlessness is caused by falling at the same rate as your surroundings.",
+     "options": [
+      "Gravity is stronger in a vacuum than it is in air.",
+      "Objects of different weights fall at different speeds in space.",
+      "Weightlessness is caused by falling at the same rate as your surroundings.",
+      "Centrifugal force is a real force but is called 'fictitious'."
+     ]
+    },
+    {
+     "answer": "Confirm availability of all mission assets like the sensor and rotation mechanism.",
+     "options": [
+      "Connect the PocketLab to a high-voltage power source.",
+      "Immediately drop the sensor to see if it works.",
+      "Confirm availability of all mission assets like the sensor and rotation mechanism.",
+      "Calculate the exact trajectory of the New Shepard 29 rocket."
+     ],
+     "question": "What is the very first step required before launching the hands-on lab experiment?"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "ncZ7E79b9BY8b1N0aHM8",
+  "id": 6,
+  "title": "Magnets Act Like Springs",
+  "description": "Learn how the strength of a magnet can change the acceleration of a car on a track.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "\"The color and the weight of the magnets\"",
+      "\"The temperature and the age of the magnets\"",
+      "\"The brand and the shape of the magnets\"",
+      "\"The number and the position of the magnets\""
+     ],
+     "answer": "\"The brand and the shape of the magnets\"",
+     "question": "\"In the investigation, what two factors can be changed regarding the magnets to observe different results?\""
+    },
+    {
+     "answer": "\"TRUE\"",
+     "options": [
+      "\"FALSE\"",
+      "\"TRUE\""
+     ],
+     "question": "\"Can magnets exert a repelling force on one another without physical contact?\""
+    },
+    {
+     "answer": "\"The number and the position of the magnets\"",
+     "options": [
+      "\"The color and the weight of the magnets\"",
+      "\"The temperature and the age of the magnets\"",
+      "\"The brand and the shape of the magnets\"",
+      "\"The number and the position of the magnets\""
+     ],
+     "question": "\"In the investigation, what two factors can be changed regarding the magnets to observe different results?\""
+    },
+    {
+     "question": "\"What is the primary relationship that students are asked to investigate concerning magnetic fields?\"",
+     "options": [
+      "\"The relationship between magnetic field strength and repelling force\"",
+      "\"The relationship between the speed of light and magnetic poles\"",
+      "\"The relationship between magnet size and magnetic color\"",
+      "\"The relationship between gravity and magnetic field strength\""
+     ],
+     "answer": "\"The relationship between magnetic field strength and repelling force\""
+    },
+    {
+     "options": [
+      "\"Because magnets are often made of coiled spring steel\"",
+      "\"Because magnets naturally bounce when they hit the floor\"",
+      "\"Because springs are magnetic by nature\"",
+      "\"Because magnets can exert a varying repelling force as they get closer, similar to a compressed spring\""
+     ],
+     "question": "\"Why is the analogy 'Magnets Act Like Springs' used for this investigation?\"",
+     "answer": "\"Because magnets can exert a varying repelling force as they get closer, similar to a compressed spring\""
+    }
+   ]
+  }
+ },
+ {
+  "docId": "xt79lDBJd1DxWcTHtpr8",
+  "id": 8,
+  "title": "Investigating Mass and Acceleration",
+  "description": "Investigate how applying different forces to an object changes how fast it accelerates and explore Newton’s Second Law in action.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "According to Newton's Second Law of Motion, what are the three fundamental variables that define the motion of an object?",
+     "answer": "Mass, force, and acceleration",
+     "options": [
+      "Time, momentum, and energy",
+      "Speed, weight, and distance",
+      "Mass, force, and acceleration",
+      "Velocity, friction, and gravity"
+     ]
+    },
+    {
+     "answer": "By increasing or decreasing the pulling weights",
+     "options": [
+      "By pushing the cart manually with different strengths",
+      "By increasing or decreasing the pulling weights",
+      "By changing the mass of the cart itself",
+      "By adjusting the height of the pulley"
+     ],
+     "question": "In the context of the Half-Atwood Machine described, how is the force applied to the cart modified?"
+    },
+    {
+     "options": [
+      "The object's acceleration will increase.",
+      "The object's acceleration will decrease.",
+      "The object's mass will increase.",
+      "The object will move at a constant velocity immediately."
+     ],
+     "question": "Based on the background analogy of pushing a chair, what is the expected outcome of applying more force to an object of constant mass?",
+     "answer": "The object's acceleration will increase."
+    },
+    {
+     "answer": "How the mass of an object affects its acceleration",
+     "question": "Newton's Second Law answers two fundamental questions. One is how force affects acceleration. What is the other?",
+     "options": [
+      "How the speed of an object affects its mass",
+      "How the volume of an object affects its weight",
+      "How the mass of an object affects its acceleration",
+      "How the friction of a surface affects the force"
+     ]
+    },
+    {
+     "options": [
+      "A rubber band",
+      "A magnetic field",
+      "A rigid metal rod",
+      "A string"
+     ],
+     "answer": "A string",
+     "question": "In the Half-Atwood Machine, what connects the cart to the pulling weights?"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "bRfQ7JlRYfFwGunSZZX0",
+  "id": 15,
+  "title": "Color and Temperature of Objects",
+  "description": "Explore the hidden relationship between colour, light and heat in everyday life.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "According to the physics of light, what happens to light energy when it hits a light-colored object?",
+     "options": [
+      "The light is absorbed and increases the object's temperature.",
+      "The light is reflected and the energy is redirected away.",
+      "The light energy is destroyed upon impact.",
+      "The light is trapped and turns into chemical energy."
+     ],
+     "answer": "The light is reflected and the energy is redirected away."
+    },
+    {
+     "options": [
+      "Black fabric is naturally heavier than white fabric.",
+      "Black objects attract more sunlight toward the person.",
+      "The black shirt reflects more visible wavelengths.",
+      "The black shirt absorbs light energy and converts it into heat."
+     ],
+     "answer": "The black shirt absorbs light energy and converts it into heat.",
+     "question": "Why does wearing a black t-shirt feel much hotter than wearing a white t-shirt on a sunny day?"
+    },
+    {
+     "options": [
+      "To speed up the data collection process.",
+      "To make the graph lines cross each other eventually.",
+      "To ensure both sensors receive the same amount of initial light energy.",
+      "To prevent the heat source from burning the paper covers."
+     ],
+     "question": "In the experimental protocol, why must both sensors be placed equidistant from the heat source?",
+     "answer": "To ensure both sensors receive the same amount of initial light energy."
+    },
+    {
+     "question": "What is the primary scientific term used when light is 'trapped' by an object and turned into heat?",
+     "answer": "Absorption",
+     "options": [
+      "Refraction",
+      "Transmission",
+      "Absorption",
+      "Reflection"
+     ]
+    },
+    {
+     "answer": "Wear white to reflect the energy.",
+     "options": [
+      "Wear gray to balance absorption and reflection.",
+      "Wear dark colors to block the sun's rays.",
+      "Wear white to reflect the energy.",
+      "Wear black to capture the energy."
+     ],
+     "question": "Based on the experiment's 'Final Conclusion,' what should you do if you want to stay as cool as possible?"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "fr3JdDoN0TYCU7PQrQoK",
+  "id": 16,
+  "title": "Crash Cushion Design and Investigation with Voyager",
+  "description": "Design and test crash cushions to minimise acceleration in a car crash.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "According to the source material, what are the two main factors that determine an object's momentum?",
+     "options": [
+      "Speed and direction",
+      "Mass and velocity",
+      "Weight and gravity",
+      "Acceleration and force"
+     ],
+     "answer": "Mass and velocity"
+    },
+    {
+     "options": [
+      "The Law of Conservation of Energy",
+      "Newton's Third Law of Motion",
+      "Newton's Second Law of Motion",
+      "Newton's First Law of Motion"
+     ],
+     "question": "Which scientific law explains why a wall exerts a force back on a car during a crash?",
+     "answer": "Newton's Third Law of Motion"
+    },
+    {
+     "options": [
+      "It eliminates the force of the wall entirely.",
+      "It makes the change in momentum happen more gradually.",
+      "It increases the starting velocity of the car.",
+      "It increases the mass of the vehicle before impact."
+     ],
+     "answer": "It makes the change in momentum happen more gradually.",
+     "question": "How does a well-designed crash cushion protect passengers during a collision?"
+    },
+    {
+     "answer": "A collision with a rigid wall",
+     "options": [
+      "The energy absorption of a spring",
+      "A collision with a rigid wall",
+      "The car traveling at a constant speed",
+      "A gradual impact with a cushion"
+     ],
+     "question": "In a Force vs. Time graph of a collision, what does a sharp, tall spike represent?"
+    },
+    {
+     "question": "What is the primary goal of civil engineers when designing highway crash cushions?",
+     "options": [
+      "To prevent cars from ever hitting the wall",
+      "To make the walls of the highway indestructible",
+      "To reduce the impact force experienced by passengers",
+      "To increase the speed of traffic"
+     ],
+     "answer": "To reduce the impact force experienced by passengers"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "hN41gQTkET0dZlhoKFjv",
+  "id": 20,
+  "title": "Balloon Pressure Paradox",
+  "description": "Investigate how air can move from one balloon to another.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "The outward force created by air molecules hitting the inner walls.",
+      "The suction force that pulls outside air into the valve.",
+      "The friction caused by air moving through the valve.",
+      "The weight of the latex skin pressing down on the air."
+     ],
+     "question": "According to the investigation variables, how is 'Internal Pressure' defined within the balloon system?",
+     "answer": "The outward force created by air molecules hitting the inner walls."
+    },
+    {
+     "options": [
+      "Both containers show a perfectly straight line on a pressure graph.",
+      "The balloon's pressure drops faster and more predictably than the tank's.",
+      "The tank shows a linear pressure drop, while the balloon shows a complex curve.",
+      "Neither container changes pressure until they are completely empty."
+     ],
+     "answer": "The tank shows a linear pressure drop, while the balloon shows a complex curve.",
+     "question": "When comparing a rigid steel tank to a latex balloon, how does the pressure behave as air is released?"
+    },
+    {
+     "options": [
+      "The large balloon shrinks to match the small one.",
+      "Air flows from the small balloon into the large balloon.",
+      "The air stops moving because the system is already balanced.",
+      "The two balloons immediately reach an equal size."
+     ],
+     "answer": "Air flows from the small balloon into the large balloon.",
+     "question": "In 'Case A', where a large balloon and a small balloon are connected by a valve, what is the 'Paradox' that occurs when the valve is opened?"
+    },
+    {
+     "question": "Why is the internal pressure higher in a smaller balloon than in a larger one?",
+     "options": [
+      "The air inside a small balloon is much hotter than in a large one.",
+      "The rubber is forced around a sharper curve, creating higher wall tension.",
+      "The rubber skin is thicker when the balloon is small.",
+      "The smaller balloon contains more total air molecules."
+     ],
+     "answer": "The rubber is forced around a sharper curve, creating higher wall tension."
+    },
+    {
+     "options": [
+      "It measures the weight of the air inside the balloon.",
+      "It is the force that keeps the valve from leaking.",
+      "It acts like a rubber band trying to pull the skin inward.",
+      "It pushes the air molecules away from the center of the balloon."
+     ],
+     "question": "What is the specific role of 'Surface Tension' in this experiment?",
+     "answer": "It acts like a rubber band trying to pull the skin inward."
+    }
+   ]
+  }
+ },
+ {
+  "docId": "mHYQ8DS3YazwYwKy5TVQ",
+  "id": 20,
+  "title": "Mapping Ocean Floor Features",
+  "description": "Create a model of the ocean floor to uncover evidence of tectonic plate motion.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "How does a voyager rangefinder or sonar device determine the depth of a specific point on the ocean floor?",
+     "options": [
+      "By measuring the change in water temperature at different depths.",
+      "By measuring the time it takes for a signal to bounce off a surface and return.",
+      "By using high-resolution cameras to visually estimate the distance to the bottom.",
+      "By calculating the water pressure exerted on the device's sensor."
+     ],
+     "answer": "By measuring the time it takes for a signal to bounce off a surface and return."
+    },
+    {
+     "answer": "Plates moving away from each other at a divergent boundary.",
+     "options": [
+      "Plates moving away from each other at a divergent boundary.",
+      "Two plates colliding to form a non-volcanic mountain range.",
+      "Plates sliding past each other at a transform boundary.",
+      "One plate sinking beneath another at a subduction zone."
+     ],
+     "question": "Which tectonic plate movement is most likely responsible for the formation of an oceanic ridge?"
+    },
+    {
+     "answer": "To simulate how scientists collect data to provide evidence of plate motion.",
+     "options": [
+      "To prove that the ocean floor is a perfectly flat surface.",
+      "To determine the chemical composition of the materials used in the model.",
+      "To simulate how scientists collect data to provide evidence of plate motion.",
+      "To measure the exact temperature of the simulated ocean floor."
+     ],
+     "question": "When students create models of an oceanic ridge and trench, what is the primary goal of using a rangefinder to map them?"
+    },
+    {
+     "options": [
+      "It shows that the ocean floor is much older than the continents.",
+      "It proves that the ocean level is rising due to plate thickness.",
+      "It demonstrates that the Earth's core is solidifying over time.",
+      "It reveals topographic features that can only be explained by plates moving and interacting."
+     ],
+     "answer": "It reveals topographic features that can only be explained by plates moving and interacting.",
+     "question": "Why is mapping the ocean floor considered essential evidence for the theory of tectonic plate motion?"
+    },
+    {
+     "options": [
+      "A divergent boundary where the seafloor is spreading.",
+      "A convergent boundary where subduction is occurring.",
+      "A mid-plate region with no tectonic activity.",
+      "The center of a tectonic plate where the crust is thickest."
+     ],
+     "answer": "A convergent boundary where subduction is occurring.",
+     "question": "In the context of mapping the ocean floor, what does a deep oceanic trench typically represent?"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "iPJKKbM9Tajb97eNQu9Y",
+  "id": 21,
+  "title": "Digital and Analog",
+  "description": "See how digital and analog signals carry information by encoding and decoding messages using light.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "In the context of the lab protocol, which term describes a signal that transmits information through continuous variations, like the smoothly varying brightness of a lightbulb?",
+     "options": [
+      "Binary Code",
+      "Digital Signal",
+      "Fiber Optic Signal",
+      "Analog Signal"
+     ],
+     "answer": "Analog Signal"
+    },
+    {
+     "question": "Which of the following is a characteristic of a digital signal?",
+     "options": [
+      "It uses distinct, discrete states like ON or OFF.",
+      "It is represented by a smooth, flowing wave.",
+      "It is highly sensitive to even the smallest amount of static noise.",
+      "It can be any value between two points."
+     ],
+     "answer": "It uses distinct, discrete states like ON or OFF."
+    },
+    {
+     "answer": "Dimmer switches",
+     "question": "According to the 'Signal Dictionary,' which of these is an everyday example of an analog signal?",
+     "options": [
+      "Computer processors",
+      "MP3 files",
+      "Fiber optic internet",
+      "Dimmer switches"
+     ]
+    },
+    {
+     "options": [
+      "Digital signals contain more detailed information.",
+      "Digital signals do not require a power source.",
+      "Small amounts of noise won't easily change a '' to a ''.",
+      "Digital signals travel much faster than analog waves."
+     ],
+     "question": "Why might a digital signal be considered more reliable than an analog signal when there is 'noise' or interference?",
+     "answer": "Small amounts of noise won't easily change a '' to a ''."
+    },
+    {
+     "question": "During the 'System Calibration' step of the lab, why are students instructed to dim the surrounding room lights?",
+     "answer": "To reduce baseline signal interference from overhead lamps.",
+     "options": [
+      "To reduce baseline signal interference from overhead lamps.",
+      "To increase the distance the light can travel.",
+      "To make the SOS message look more realistic.",
+      "To save battery power in the circuit."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "sf1D1Hq7mhWTgyt3K7h2",
+  "id": 21,
+  "title": "Matching Motion Graphs",
+  "description": "Analyse data from moving objects to explore how position changes over time and learn to read the story graphs tell about motion.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "If two different motion lines on the same position vs. time graph intersect at a specific point, what does that intersection represent?",
+     "answer": "The two cars are at the same location at the same time.",
+     "options": [
+      "The two cars have the same acceleration.",
+      "The two cars are at the same location at the same time.",
+      "The two cars have collided and stopped.",
+      "The two cars are traveling at the same speed."
+     ]
+    },
+    {
+     "question": "How can you determine the starting position of the car by looking at a position vs. time graph?",
+     "answer": "By looking at the value on the vertical axis where time equals zero (t=0).",
+     "options": [
+      "By calculating the slope of the first segment.",
+      "By measuring the total length of the line.",
+      "By looking at the value on the vertical axis where time equals zero (t=0).",
+      "By finding the highest point on the graph."
+     ]
+    },
+    {
+     "question": "True or False: On a position vs. time graph, a steeper slope always represents a faster speed, regardless of whether the slope is positive or negative.",
+     "options": [
+      "False",
+      "True"
+     ],
+     "answer": "True"
+    },
+    {
+     "question": "On a position vs. time graph, what does a horizontal line segment indicate about the motion of the PocketLab G-Force car?",
+     "options": [
+      "The car is moving at a constant, non-zero speed.",
+      "The car is accelerating at a steady rate.",
+      "The car is stationary (at rest).",
+      "The car is returning to its starting position."
+     ],
+     "answer": "The car is stationary (at rest)."
+    },
+    {
+     "question": "Which mathematical feature of a position vs. time graph directly corresponds to the velocity of the car?",
+     "options": [
+      "The slope of the line.",
+      "The total area under the curve.",
+      "The curvature of the line.",
+      "The y-intercept of the graph."
+     ],
+     "answer": "The slope of the line."
+    }
+   ]
+  }
+ },
+ {
+  "docId": "WeAtNrtgY1lQDhPCRhVC",
+  "id": 22,
+  "title": "Exoplanets Discovery",
+  "description": "Explore how light data reveals the presence of planets beyond our solar system.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "What is the primary reason it is so difficult for astronomers to take a direct photograph of an exoplanet?",
+     "answer": "The blinding glare of the host star",
+     "options": [
+      "Space dust blocking all visual paths",
+      "Exoplanets do not reflect any light",
+      "The lack of light in deep space",
+      "The blinding glare of the host star"
+     ]
+    },
+    {
+     "answer": "To shrink a massive, distant system down to a workable scale",
+     "options": [
+      "To find planets that are too small for math to calculate",
+      "To replace the need for real space telescopes",
+      "To provide a direct photograph of the distant planet",
+      "To shrink a massive, distant system down to a workable scale"
+     ],
+     "question": "According to the lab setup, what is the purpose of using a scientific model for exoplanet discovery?"
+    },
+    {
+     "question": "What does the PocketLab light sensor represent in the tabletop galaxy model?",
+     "answer": "A telescope or observatory",
+     "options": [
+      "A telescope or observatory",
+      "The exoplanet's atmosphere",
+      "The host star",
+      "A cosmic dust cloud"
+     ]
+    },
+    {
+     "answer": "Perpendicular to the light beam",
+     "question": "How should the exoplanets be moved to correctly simulate a transit path in the model?",
+     "options": [
+      "Directly toward the sensor",
+      "Parallel to the light beam",
+      "In a vertical circle above the lamp",
+      "Perpendicular to the light beam"
+     ]
+    },
+    {
+     "question": "In the lab model, what item is used to represent an exoplanet?",
+     "answer": "Spherical objects of varying sizes like marbles or tennis balls",
+     "options": [
+      "The PocketLab sensor itself",
+      "Transparent glass beads",
+      "Spherical objects of varying sizes like marbles or tennis balls",
+      "Flat discs cut from paper"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "aHH3h9aSIhcnDYwOF6Tf",
+  "id": 23,
+  "title": "Properties of a Wave",
+  "description": "Explore how wave properties can be observed using a pendulum.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "A periodic motion where internal forces cause the movement to continually repeat.",
+     "options": [
+      "A constant linear movement that proceeds in a single direction without stopping.",
+      "The movement of an object that slows down and stops due to friction.",
+      "Any motion that occurs at a high frequency regardless of the path taken.",
+      "A periodic motion where internal forces cause the movement to continually repeat."
+     ],
+     "question": "According to the background information, what defines SimpleHarmonicMotion?"
+    },
+    {
+     "question": "Which of the following is listed in the source material as an example of harmonic motion?",
+     "options": [
+      "The steady rotation of a ceiling fan.",
+      "The flight path of a projectile launched at an angle.",
+      "The up and down movement of a bungee jumper.",
+      "The rolling of a ball down a steep incline."
+     ],
+     "answer": "The up and down movement of a bungee jumper."
+    },
+    {
+     "question": "Which specific measurement is used to analyze the motion of the pendulum in this investigation?",
+     "options": [
+      "A Temperature vs. Time graph.",
+      "An AngularVelocity graph.",
+      "A LinearAcceleration graph.",
+      "A LightIntensity graph."
+     ],
+     "answer": "An AngularVelocity graph."
+    },
+    {
+     "options": [
+      "What is the maximum speed a bungee jumper can reach?",
+      "Which variables affect the period and amplitude of a pendulum?",
+      "How does the mass of the bob change the gravity constant?",
+      "Does the color of the tape affect the AngularVelocity?"
+     ],
+     "answer": "Which variables affect the period and amplitude of a pendulum?",
+     "question": "What is the primary investigation question for this pendulum lab?"
+    },
+    {
+     "answer": "Simple Harmonic Motion.",
+     "question": "The ticking of a classic metronome is provided as an example of what concept?",
+     "options": [
+      "Amplitude.",
+      "Simple Harmonic Motion.",
+      "Angular Velocity.",
+      "Mathematical modeling."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "nM98Lxr7tRmyD4PPn134",
+  "id": 23,
+  "title": "Polarized Light",
+  "description": "Investigate of polarized sunglasses actually help protect your eyes.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "It consists of chaotic,  multidirectional vibrations.",
+     "options": [
+      "It only vibrates horizontally to create glare.",
+      "It travels in a straight line without any wave vibration.",
+      "It vibrates in a single, flat plane.",
+      "It consists of chaotic,  multidirectional vibrations."
+     ],
+     "question": "According to the investigation parameters, what is the defining characteristic of unpolarized light's wave orientation?"
+    },
+    {
+     "answer": "LCD computer screens",
+     "question": "Which of the following is identified in the lab slides as a common source of polarized light?",
+     "options": [
+      "Standard LED lamps",
+      "The Sun",
+      "Incandescent light bulbs",
+      "LCD computer screens"
+     ]
+    },
+    {
+     "answer": "They use a dark tint to absorb all light equally.",
+     "options": [
+      "They rotate the light waves to make them less intense.",
+      "They use a dark tint to absorb all light equally.",
+      "They use an optical grid to block horizontal waves.",
+      "They reflect all incoming light back to the source."
+     ],
+     "question": "What is the primary mechanism by which non-polarized sunglasses protect the eyes?"
+    },
+    {
+     "options": [
+      "Lumens",
+      "Lux",
+      "Watts",
+      "Amperes"
+     ],
+     "answer": "Lux",
+     "question": "What unit of measurement is used by the PocketLab sensor to capture light intensity data?"
+    },
+    {
+     "options": [
+      "Record Baseline (intensity with NO filters)",
+      "The temperature of the light source",
+      "The maximum rotation angle",
+      "The intensity of Filter 1 alone"
+     ],
+     "question": "In the data collection protocol, what is the first measurement a student should record before inserting any filters?",
+     "answer": "Record Baseline (intensity with NO filters)"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "5leT7MMdK9q6fka49dAg",
+  "id": 29,
+  "title": "Magnetic Field of a Slinky",
+  "description": "Explore how electric currents turn into magnetic fields and what controls their strength.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "To determine how the magnetic field changes as electrical current flows through the coils.",
+     "options": [
+      "To determine how the magnetic field changes as electrical current flows through the coils.",
+      "To measure the gravitational pull exerted by a metal slinky on a magnet.",
+      "To calculate the resistance of the wire using the slinky's elasticity.",
+      "To find the permanent magnetic poles of a standard non-powered slinky."
+     ],
+     "question": "Based on the lesson outline, what is the primary objective when students explore the magnetic field of a slinky?"
+    },
+    {
+     "options": [
+      "A parallel plate capacitor.",
+      "A step-down transformer.",
+      "A solenoid or electromagnetic coil.",
+      "A semiconductor diode."
+     ],
+     "question": "In this investigation, the slinky serves as a practical model for which electronic component?",
+     "answer": "A solenoid or electromagnetic coil."
+    },
+    {
+     "answer": "The magnetic field disappears because the source of the field is removed.",
+     "options": [
+      "The magnetic field disappears because the source of the field is removed.",
+      "The slinky becomes a permanent magnet and retains the field.",
+      "The field turns into an electric field and stays inside the wire.",
+      "The magnetic field strength doubles temporarily due to induction."
+     ],
+     "question": "What happens to the magnetic field of the slinky when the electrical current is completely turned off?"
+    },
+    {
+     "question": "In the context of the 'Magnetic Field of Current through a Slinky' experiment, why is the slinky's shape important?",
+     "answer": "The loops allow the individual magnetic fields of each turn to add together.",
+     "options": [
+      "The shape prevents the electricity from escaping into the air.",
+      "The slinky's shape is only for decoration and has no effect on the field.",
+      "The circular shape allows the current to flow faster than in a straight wire.",
+      "The loops allow the individual magnetic fields of each turn to add together."
+     ]
+    },
+    {
+     "question": "The lesson involves using PocketLab and CloudLab. What is the most likely role of these tools in the experiment?",
+     "options": [
+      "To detect and record the magnitude of the magnetic field generated by the slinky.",
+      "To increase the friction of the slinky on the table.",
+      "To provide the physical metal material needed to build the slinky.",
+      "To act as the primary battery source for the electrical current."
+     ],
+     "answer": "To detect and record the magnitude of the magnetic field generated by the slinky."
+    }
+   ]
+  }
+ },
+ {
+  "docId": "6CqBhUImqZJBVTf4IM1a",
+  "id": 51,
+  "title": "Force and Acceleration",
+  "description": "",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "Mass, force, and acceleration",
+     "question": "According to Newton's Second Law of Motion, which three factors are related to each other?",
+     "options": [
+      "Velocity, energy, and rotation",
+      "Weight, distance, and friction",
+      "Mass, force, and acceleration",
+      "Gravity, speed, and time"
+     ]
+    },
+    {
+     "options": [
+      "The PocketLab sensor",
+      "The length of the string",
+      "The hanging pulling weights",
+      "The wheels of the cart"
+     ],
+     "question": "In the Half-Atwood Machine experiment, what acts as the force that pulls the cart?",
+     "answer": "The hanging pulling weights"
+    },
+    {
+     "question": "When investigating how force affects acceleration, which variable must be kept constant (locked)?",
+     "answer": "The mass of the object",
+     "options": [
+      "The amount of force applied",
+      "The length of the table",
+      "The speed of the cart",
+      "The mass of the object"
+     ]
+    },
+    {
+     "answer": "When the only thing pulling on an object is gravity",
+     "question": "What is the scientific definition of freefall?",
+     "options": [
+      "When an object reaches its maximum speed while falling",
+      "When an object is floating in a place with zero gravity",
+      "When an object is moving in a straight line at a constant speed",
+      "When the only thing pulling on an object is gravity"
+     ]
+    },
+    {
+     "answer": "They are in a constant state of freefall around the Earth",
+     "options": [
+      "They are too far away from Earth for gravity to reach them",
+      "The atmosphere in the station cancels out gravity",
+      "There is no gravity in space",
+      "They are in a constant state of freefall around the Earth"
+     ],
+     "question": "Why do astronauts on the International Space Station feel weightless?"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "ngTPe7Wobj5buvhQp2z8",
+  "id": 54,
+  "title": "Investigating Gas Law",
+  "description": "Investigate how changing volume affects the pressure of a gas.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "According to the investigation question, what is the primary relationship being studied in this lab?",
+     "options": [
+      "The relationship between volume and barometric pressure.",
+      "The relationship between mass and the volume of a container.",
+      "The relationship between light intensity and gas density.",
+      "The relationship between temperature and pressure."
+     ],
+     "answer": "The relationship between volume and barometric pressure."
+    },
+    {
+     "answer": "Barometric pressure sensor",
+     "options": [
+      "Humidity sensor",
+      "Acceleration sensor",
+      "Barometric pressure sensor",
+      "Ambient temperature sensor"
+     ],
+     "question": "Which specific sensor on the PocketLab device is required for this experiment?"
+    },
+    {
+     "options": [
+      "By blowing more air into the bag through a straw.",
+      "By heating the bag with a hair dryer.",
+      "By squeezing the plastic bag with varying amounts of strength.",
+      "By placing the bag in a vacuum chamber."
+     ],
+     "answer": "By squeezing the plastic bag with varying amounts of strength.",
+     "question": "In the pre-lab observations, how are students instructed to change the volume of the gas?"
+    },
+    {
+     "answer": "To keep the amount of gas particles constant.",
+     "question": "What is the importance of ensuring the plastic ziplock bag is 'sealed closed' before squeezing?",
+     "options": [
+      "To prevent the PocketLab from getting wet.=",
+      "To keep the amount of gas particles constant.",
+      "To increase the transparency of the plastic material.",
+      "To maintain a constant temperature inside the bag."
+     ]
+    },
+    {
+     "answer": "The pressure increases.",
+     "question": "When you squeeze the bag and decrease the volume, what happens to the internal pressure (P)?",
+     "options": [
+      "The pressure decreases.",
+      "The pressure increases.",
+      "The pressure remains exactly the same.",
+      "The pressure drops to zero."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "kRVIdKw8MRKtsZQugjtQ",
+  "id": 55,
+  "title": "Investigating Object Position",
+  "description": "Explore how movement creates different position vs time graphs.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "To model the changing position of an object over a period of time",
+      "To measure the internal temperature of a speeding race car",
+      "To calculate the total mass of an object in motion",
+      "To determine the chemical composition of flying footballs"
+     ],
+     "question": "What is the primary purpose of a position vs. time graph as described in the source material?",
+     "answer": "To model the changing position of an object over a period of time"
+    },
+    {
+     "question": "In the context of the 'Match the Graph' activity, what role does the PocketLab rangefinder play?",
+     "options": [
+      "It regulates the speed of turtles with jetpacks",
+      "It measures the force applied to an object",
+      "It acts as a sensor to track your changing position in the room",
+      "It records the sound waves produced by moving objects"
+     ],
+     "answer": "It acts as a sensor to track your changing position in the room"
+    },
+    {
+     "question": "When looking at a position vs. time graph, what does the horizontal axis typically represent?",
+     "options": [
+      "Time (t)",
+      "Velocity (v)",
+      "Position (x)",
+      "Acceleration (a)"
+     ],
+     "answer": "Time (t)"
+    },
+    {
+     "options": [
+      "A curved line pointing downward",
+      "A diagonal line sloping upward",
+      "A horizontal line",
+      "A vertical line"
+     ],
+     "answer": "A horizontal line",
+     "question": "If an object is stationary (not moving), how will its position vs. time graph appear?"
+    },
+    {
+     "question": "According to the source material, which of the following is an example of what these graphs can help model?",
+     "answer": "The movement of speeding race cars",
+     "options": [
+      "The brightness of orbiting satellites",
+      "The movement of speeding race cars",
+      "The weight of a turtle in a shell",
+      "The fuel efficiency of jetpacks"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "fJ2UFTM4ZUAYYHOARmor",
+  "id": 56,
+  "title": "Measuring Breath Humidity",
+  "description": "Ever wondered where the water in your breath comes from?",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "Oxygen ",
+      "Argon ",
+      "Nitrogen ",
+      "Carbon dioxide "
+     ],
+     "question": "When you inhale, what specific gas does your body take in from the air to supply your bloodstream?",
+     "answer": "Oxygen "
+    },
+    {
+     "question": "What is the 'hidden' ingredient that is released into the air every time you breathe out?",
+     "options": [
+      "Hydrogen gas",
+      "Liquid water droplets",
+      "Methane gas",
+      "Water vapor"
+     ],
+     "answer": "Water vapor"
+    },
+    {
+     "options": [
+      "Sweat glands in the throat",
+      "The conversion of nitrogen into water",
+      "The mouth and lungs",
+      "The external humidity in the room"
+     ],
+     "answer": "The mouth and lungs",
+     "question": "Where does the moisture found in your exhaled breath originally come from?"
+    },
+    {
+     "options": [
+      "Oxygen meter",
+      "Thermometer",
+      "Barometer",
+      "Humidity sensor"
+     ],
+     "answer": "Humidity sensor",
+     "question": "Which tool can be used to measure the percentage of water vapor in the air from your breath?"
+    },
+    {
+     "question": "Why might an athlete be interested in measuring the humidity of their breath?",
+     "answer": "To determine their level of hydration",
+     "options": [
+      "To determine their level of hydration",
+      "To see if they are breathing too fast",
+      "To check how much oxygen they are using",
+      "To measure their lung capacity"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "r4GgPgVZBbWUNGWnUzYr",
+  "id": 59,
+  "title": "What Really Causes Seasons",
+  "description": "Find out how Earth’s tilt causes the seasons, and challenge common misconceptions about seasonal changes.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "Both the Northern and Southern Hemispheres would experience the same season at the same time",
+     "question": "If Earth's seasons were caused by its distance from the Sun, what would we expect to observe regarding the hemispheres?",
+     "options": [
+      "Both the Northern and Southern Hemispheres would experience the same season at the same time",
+      "The equator would be the only place with changing seasons",
+      "One hemisphere would be in summer while the other is in winter",
+      "The seasons would only change every 100 years"
+     ]
+    },
+    {
+     "question": "What role does the 'PocketLab' technology play in the lesson's investigation?",
+     "answer": "It provides a way to collect data to validate the seasonal model",
+     "options": [
+      "It provides a way to collect data to validate the seasonal model",
+      "It calculates the gravitational pull of the Sun",
+      "It replaces the need for a physical light source in the model",
+      "It acts as a telescope to view distant stars"
+     ]
+    },
+    {
+     "question": "When a hemisphere is tilted away from the Sun, what happens to the concentration of solar energy hitting that region?",
+     "answer": "The energy is spread over a larger area, making it less intense",
+     "options": [
+      "The energy is spread over a larger area, making it less intense",
+      "The energy is reflected entirely by the atmosphere",
+      "The energy is more concentrated on a smaller area",
+      "The Sun's rays become physically colder before reaching the surface"
+     ]
+    },
+    {
+     "options": [
+      "The chemical composition of the Earth's atmosphere",
+      "How to calculate the exact distance to the Sun in kilometers",
+      "The effect of the Earth's magnetic field on solar wind",
+      "How tilt causes the intensity of light to change on a surface"
+     ],
+     "answer": "How tilt causes the intensity of light to change on a surface",
+     "question": "During the model-building process, what are students primarily investigating?"
+    },
+    {
+     "options": [
+      "The entire Earth would be covered in ice",
+      "There would be no change in seasons throughout the year",
+      "Summer would last for the entire year in both hemispheres",
+      "The seasons would change twice as fast"
+     ],
+     "question": "If the Earth had no axial tilt (tilt of 0∘), what would be the result for the seasons?",
+     "answer": "There would be no change in seasons throughout the year"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "7N9usToOScTV0Kz4gwXd",
+  "id": 72,
+  "title": "Gravitational Potential Energy to Kinetic Energy",
+  "description": "Explore how energy transforms in motion and visualize these changes through real-time data.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "It remains constant but changes forms.",
+      "It slowly decreases as the object moves.",
+      "It is created when an object starts moving.",
+      "It increases as the object gains speed."
+     ],
+     "question": "According to the Law of Conservation of Energy, what happens to the total amount of energy in a closed system?",
+     "answer": "It remains constant but changes forms."
+    },
+    {
+     "options": [
+      "Kinetic Energy only depends on velocity, not mass.",
+      "Mass has no effect on Kinetic Energy.",
+      "If mass increases, Kinetic Energy decreases.",
+      "If mass increases, Kinetic Energy increases."
+     ],
+     "question": "Which of the following describes the relationship between an object's mass and its Kinetic Energy (KE)?",
+     "answer": "If mass increases, Kinetic Energy increases."
+    },
+    {
+     "answer": "To ensure only gravity is doing the work on the cart.",
+     "options": [
+      "To prevent the cart from falling off the side of the ramp.",
+      "Because pushing the cart would break the wireless sensor.",
+      "Because mass only affects speed if the cart starts from rest.",
+      "To ensure only gravity is doing the work on the cart."
+     ],
+     "question": "In the provided experimental setup, why is it important to 'not push' the cart during release?"
+    },
+    {
+     "options": [
+      "The velocity depends on the width of the cart, not the weight.",
+      "The heavy cart will be significantly faster.",
+      "Both carts will have the same final velocity.",
+      "The light cart will be faster because it has less weight."
+     ],
+     "question": "In a perfect system without friction, how does the final velocity of a heavy cart compare to a light cart when released from the same height?",
+     "answer": "Both carts will have the same final velocity."
+    },
+    {
+     "answer": "Wireless Sensor.",
+     "options": [
+      "Wireless Sensor.",
+      "Variable Masses.",
+      "Measuring Tape.",
+      "Adjustable Ramp."
+     ],
+     "question": "Which tool is specifically used in this lab to capture the position and speed data of the cart over time?"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "apdiqXgYSDn4PsOCOs0A",
+  "id": 72,
+  "title": "Roller Coaster Potential Energy",
+  "description": "",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "Magnetic field sensor",
+     "question": "Which specific sensor on the Voyager device is used to detect the movement of the HotRod through the timing gates?",
+     "options": [
+      "Accelerometer",
+      "Light sensor",
+      "Barometric pressure sensor",
+      "Magnetic field sensor"
+     ]
+    },
+    {
+     "question": "According to the lesson objectives, what must students do immediately after constructing the roller coaster track but before using the sensors?",
+     "options": [
+      "Draw diagrams and predict where GPE and KE will be highest and lowest",
+      "Immediately calculate the final velocity at the end of the track",
+      "Enable Javascript in the PocketLab app settings",
+      "Measure the mass of the HotRod using a digital scale"
+     ],
+     "answer": "Draw diagrams and predict where GPE and KE will be highest and lowest"
+    },
+    {
+     "options": [
+      "To provide the Gravitational Potential Energy (GPE)",
+      "To act as brakes for the HotRod at the end of the run",
+      "To find the velocity of the HotRod",
+      "To increase the friction on the track"
+     ],
+     "answer": "To find the velocity of the HotRod",
+     "question": "In the context of the roller coaster investigation, what is the primary purpose of using the magnetic timing gates?"
+    },
+    {
+     "options": [
+      "At the very end of the track after the car stops",
+      "The point where velocity is the highest",
+      "The highest point of the track",
+      "Inside the second magnetic gate"
+     ],
+     "answer": "The highest point of the track",
+     "question": "At which point on the roller coaster track would a student predict the Gravitational Potential Energy (GPE) to be at its maximum?"
+    },
+    {
+     "options": [
+      "Velocity",
+      "The track length",
+      "Magnetic field strength",
+      "Height"
+     ],
+     "question": "To calculate the Kinetic Energy (KE) at each gate, which variable must be derived from the timing gate data?",
+     "answer": "Velocity"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "IBSMTOSOphqEXzawlCro",
+  "id": 75,
+  "title": "Sunlight & Weather Systems",
+  "description": "See how sunlight shapes weather by changing air temperature and pressure.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "What is the primary objective of the mission described in the briefing?",
+     "answer": "To investigate the connection between sunlight and weather systems",
+     "options": [
+      "To measure the maximum temperature a PocketLab sensor can withstand",
+      "To determine if artificial light is stronger than natural sunlight",
+      "To investigate the connection between sunlight and weather systems",
+      "To count the number of clouds formed by a heat lamp"
+     ]
+    },
+    {
+     "answer": "They expand and become less dense",
+     "options": [
+      "They stop moving entirely",
+      "They contract and become more weighted",
+      "They expand and become less dense",
+      "They convert into pure sunlight"
+     ],
+     "question": "What occurs to air molecules as they become warmer due to solar energy?"
+    },
+    {
+     "question": "How is air pressure visually described for students in the mission briefing?",
+     "options": [
+      "As a giant invisible column of air pushing down on your shoulders",
+      "As a horizontal wall of wind moving toward a sensor",
+      "As the speed at which air flows through ventilation slots",
+      "As the number of degrees registered on a thermometer"
+     ],
+     "answer": "As a giant invisible column of air pushing down on your shoulders"
+    },
+    {
+     "options": [
+      "To wait for the heat source to cool down to a baseline",
+      "To give the Bluetooth connection time to find the sensor",
+      "To allow the environment to stabilize before logging data",
+      "To allow the shade cover to block the air pressure"
+     ],
+     "question": "In the experiment protocol, what is the purpose of the 3-minute waiting period?",
+     "answer": "To allow the environment to stabilize before logging data"
+    },
+    {
+     "question": "Why do meteorologists warn viewers when a 'Low Pressure System' is moving into an area?",
+     "options": [
+      "It signals that the temperature will drop below freezing instantly",
+      "It means the air is becoming too heavy to breathe",
+      "It often indicates that warm, rising air is bringing wind and storms",
+      "It is a sign that the sun is about to get much brighter"
+     ],
+     "answer": "It often indicates that warm, rising air is bringing wind and storms"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "LnHInKYfqXyohePWKVA6",
+  "id": 75,
+  "title": "SailCart Inertia",
+  "description": "What is inertia? And how does it affect how fast a sail cart moves?",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "The resistance an object has to a change in its motion.",
+     "options": [
+      "The speed at which an object travels through space.",
+      "The resistance an object has to a change in its motion.",
+      "A type of friction that stops objects from moving.",
+      "A physical force that pushes objects forward."
+     ],
+     "question": "Based on the briefing, which of the following is the best description of inertia?"
+    },
+    {
+     "question": "What is the relationship between an object's mass and its inertia?",
+     "answer": "The more mass an object has, the greater its inertia.",
+     "options": [
+      "Objects with more mass have less inertia.",
+      "Inertia only exists in objects that have no mass.",
+      "The more mass an object has, the greater its inertia.",
+      "Mass and inertia are completely unrelated concepts."
+     ]
+    },
+    {
+     "question": "In the sail cart experiment, what is the purpose of adding pennies to the plastic cup?",
+     "options": [
+      "To decrease the surface area of the sail.",
+      "To change the mass and observe the resulting change in inertia.",
+      "To increase the friction between the wheels and the table.",
+      "To change the amount of force the fan provides."
+     ],
+     "answer": "To change the mass and observe the resulting change in inertia."
+    },
+    {
+     "question": "What occurs when the forces acting on the sail cart are 'balanced'?",
+     "options": [
+      "The cart will instantly turn in the opposite direction.",
+      "The cart will begin to accelerate rapidly.",
+      "The cart's mass will automatically decrease.",
+      "There is no change in the cart's motion."
+     ],
+     "answer": "There is no change in the cart's motion."
+    },
+    {
+     "question": "Newton's First Law states that an object will keep doing exactly what it is already doing unless:",
+     "options": [
+      "The forces acting on it become balanced.",
+      "It is acted upon by an unbalanced force.",
+      "It reaches its maximum velocity.",
+      "Its mass is increased."
+     ],
+     "answer": "It is acted upon by an unbalanced force."
+    }
+   ]
+  }
+ },
+ {
+  "docId": "8LGuyMTnnLfgDdKCgdeM",
+  "id": 76,
+  "title": "Sand and Water",
+  "description": "Compare how sand and water heat up and cool down to understand how different materials store and transfer heat",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "The maximum temperature a substance can reach before it begins to melt.",
+      "The speed at which light passes through a substance like water or glass.",
+      "The amount of heat energy required to raise the temperature of a substance.",
+      "The total volume of liquid a container can hold before overflowing."
+     ],
+     "answer": "The amount of heat energy required to raise the temperature of a substance.",
+     "question": "In the scientific investigation, what does the term 'Specific Heat Capacity' represent?"
+    },
+    {
+     "answer": "The heat lamp is turned off to simulate the sun going down.",
+     "options": [
+      "The brightness of the lamp is doubled to test extreme heat.",
+      "The lamp is replaced with a cooling fan.",
+      "The heat lamp is turned off to simulate the sun going down.",
+      "The heat lamp is moved closer to the water beaker."
+     ],
+     "question": "During Phase 2 of the lab procedure, what happens to the heat lamp?"
+    },
+    {
+     "options": [
+      "Both will show the same steepness",
+      "Neither, as the temperature remains constant",
+      "Sand",
+      "Water"
+     ],
+     "question": "Which material is expected to show the steepest climb on a temperature vs. time graph under the lamp?",
+     "answer": "Sand"
+    },
+    {
+     "answer": "To act as a control variable so the data is comparable.",
+     "question": "Why is it important to place the temperature probes at identical depths in both the sand and the water?",
+     "options": [
+      "Because the probes only work at a specific depth of 2 centimeters.",
+      "To ensure the probes do not touch the bottom of the glass beakers.",
+      "To act as a control variable so the data is comparable.",
+      "To make sure the sand doesn't scratch the metal of the probe."
+     ]
+    },
+    {
+     "question": "How do the Earth's oceans help protect the planet from extreme temperature swings?",
+     "options": [
+      "By freezing quickly at night to keep the air cool.",
+      "By acting as a giant 'heat bucket' that absorbs energy without huge temperature changes.",
+      "By moving the heat to the center of the Earth.",
+      "By reflecting all of the sun's heat back into space immediately."
+     ],
+     "answer": "By acting as a giant 'heat bucket' that absorbs energy without huge temperature changes."
+    }
+   ]
+  }
+ },
+ {
+  "docId": "yk0ip4AZEjOZaGxtqlsz",
+  "id": 77,
+  "title": "Temperature Probe",
+  "description": "Test out your PocketLab Voyager and see what happens when you measure the temperature of everything around you!",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "According to the Lab Report overview, what is the primary activity you will perform to learn about temperature?",
+     "options": [
+      "Calculating the boiling point of salt water",
+      "Building a temperature probe from scratch",
+      "Measuring the temperature of everyday objects",
+      "Simulating weather patterns in a computer model"
+     ],
+     "answer": "Measuring the temperature of everyday objects"
+    },
+    {
+     "question": "When using Option 1 or Option 2 for the experiment, what specific attachment is required for the PocketLab sensor?",
+     "answer": "External temperature probe",
+     "options": [
+      "Silicone protective case",
+      "USB charging cable",
+      "Internal humidity sensor",
+      "External temperature probe"
+     ]
+    },
+    {
+     "answer": "Learning to use the PocketLab temperature probe",
+     "question": "To explore the nature of temperature, the lab suggests that users will begin by doing which of the following?",
+     "options": [
+      "Analyzing historical climate data",
+      "Learning to use the PocketLab temperature probe",
+      "Memorizing the 0∘C to 100 ∘C scale",
+      "Graphing the speed of sound"
+     ]
+    },
+    {
+     "question": "What is the intended outcome of measuring 'everyday objects' in this experiment?",
+     "options": [
+      "To test the durability of the probe",
+      "To classify objects by their density",
+      "To find which object is the most expensive",
+      "To begin learning about the nature of temperature"
+     ],
+     "answer": "To begin learning about the nature of temperature"
+    },
+    {
+     "question": "Which of the following PocketLab devices is NOT listed as an option for completing the temperature probe experiment?",
+     "answer": "PocketLab Air",
+     "options": [
+      "PocketLab Weather",
+      "PocketLab Voyager",
+      "PocketLab Air",
+      "PocketLab Thermo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "YSybJq26Ru6ZD5dx0ehV",
+  "id": 78,
+  "title": "Resource Availability",
+  "description": "What happens when plants get too much, or too little, light and water?",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "Which of the following best describes 'ideal conditions' for the growth of a population?",
+     "answer": "Conditions that allow the population to grow at a steady and healthy rate.",
+     "options": [
+      "Conditions where resource availability is constantly fluctuating between high and low.",
+      "Settings where resources are kept at the absolute minimum required for survival.",
+      "Environmental states that prioritize the growth of a single individual over the population.",
+      "Conditions that allow the population to grow at a steady and healthy rate."
+     ]
+    },
+    {
+     "question": "How does an abundance of resources typically affect a population of organisms?",
+     "answer": "It generally facilitates population growth and expansion.",
+     "options": [
+      "It generally facilitates population growth and expansion.",
+      "It forces the population to migrate to a new area with fewer resources.",
+      "It leads to a decrease in the overall health of the individual organisms.",
+      "It causes the population to immediately stop growing to conserve energy."
+     ]
+    },
+    {
+     "question": "What is the primary effect of resource scarcity on a population?",
+     "answer": "It inhibits the growth and sustainability of the population.",
+     "options": [
+      "It encourages the population to grow faster to find new resources.",
+      "It has no measurable effect on the population as long as the individuals are strong.",
+      "It creates ideal conditions for long-term steady growth.",
+      "It inhibits the growth and sustainability of the population."
+     ]
+    },
+    {
+     "question": "Which level of biological organization is affected by resource availability according to the source material?",
+     "answer": "Both individual organisms and entire populations.",
+     "options": [
+      "Only individual organisms, as populations are purely theoretical groupings.",
+      "Only large populations, as individuals are too small to be affected by resource changes.",
+      "Both individual organisms and entire populations.",
+      "Neither, as plants are largely independent of their environment."
+     ]
+    },
+    {
+     "question": "When analyzing data on organism growth, what is a key indicator that an organism is experiencing 'ideal' conditions?",
+     "answer": "The organism shows a consistent and expected increase in size or mass over time.",
+     "options": [
+      "The organism begins to wither despite having access to resources.",
+      "The organism shows a consistent and expected increase in size or mass over time.",
+      "The organism's growth fluctuates wildly from one day to the next.",
+      "The organism stops growing entirely to focus on maintaining its current size."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "hNHZGwrZlFiMTmqcXktt",
+  "id": 80,
+  "title": "Understanding Chemical Change",
+  "description": "",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "Baking soda and vinegar",
+     "options": [
+      "Baking soda and vinegar",
+      "Sugar and lemon juice",
+      "Flour and yeast",
+      "Salt and water"
+     ],
+     "question": "Which two household substances are combined in the experiment to simulate a volcanic eruption?"
+    },
+    {
+     "answer": "To make the mixture look like red lava",
+     "question": "What is the primary reason for adding food coloring to the mixture in this experiment?",
+     "options": [
+      "To increase the amount of bubbles produced",
+      "To make the mixture look like red lava",
+      "To act as a catalyst for the chemical reaction",
+      "To change the temperature of the reaction"
+     ]
+    },
+    {
+     "answer": "A chemical reaction",
+     "question": "According to the source material, what is the 'lava' in the model volcano actually representing?",
+     "options": [
+      "A chemical reaction",
+      "A physical phase change",
+      "A mechanical mixture",
+      "A biological process"
+     ]
+    },
+    {
+     "answer": "The appearance of bubbles",
+     "options": [
+      "The appearance of bubbles",
+      "The presence of red food coloring",
+      "The fast-forwarding of the video",
+      "The structure of the cardboard"
+     ],
+     "question": "What visible evidence suggests that a new substance is being formed during the experiment?"
+    },
+    {
+     "answer": "Gas",
+     "question": "In the context of the experiment, what state of matter is responsible for the 'bubbles' observed?",
+     "options": [
+      "Liquid",
+      "Solid",
+      "Gas",
+      "Plasma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "CHyb8EXkE5JvJ5vRvxiw",
+  "id": 81,
+  "title": "Energy Flow",
+  "description": "See how energy flows through an ecosystem, from the sun to living organisms, and even beyond.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "Energy",
+     "options": [
+      "Soil",
+      "Decomposition",
+      "Predation",
+      "Soil"
+     ],
+     "question": "According to the lab notebook, what is the primary factor that connects living and nonliving things within an ecosystem?"
+    },
+    {
+     "question": "What is the ultimate source of energy for the grass mentioned in the food web?",
+     "options": [
+      "The soil",
+      "The rabbit",
+      "The sun",
+      "Rainwater"
+     ],
+     "answer": "The sun"
+    },
+    {
+     "options": [
+      "By eating grass",
+      "By breathing air",
+      "By absorbing nutrients from the soil",
+      "Directly from sunlight"
+     ],
+     "answer": "By eating grass",
+     "question": "How does a rabbit obtain the energy it needs to survive?"
+    },
+    {
+     "answer": "It returns to the soil",
+     "question": "When a rabbit dies and decays, what is the final destination of its stored energy according to the energy flow cycle?",
+     "options": [
+      "It is destroyed and disappears",
+      "It remains trapped in the predator",
+      "It travels back to the sun",
+      "It returns to the soil"
+     ]
+    },
+    {
+     "answer": "Water",
+     "question": "Which of the following is a nonliving thing that a rabbit depends on for survival?",
+     "options": [
+      "Other rabbits",
+      "Water",
+      "Predators",
+      "Grass"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "jbEc53Dq0L5q3CwbXx6A",
+  "id": 84,
+  "title": "Journey Inside the Cell",
+  "description": "",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "Cell",
+     "question": "Which of the following is defined as the smallest unit of life that makes up all living things?",
+     "options": [
+      "Atom",
+      "Cell",
+      "Organelle",
+      "Nucleus"
+     ]
+    },
+    {
+     "options": [
+      "Mitochondria",
+      "Plants",
+      "Animals",
+      "Algae"
+     ],
+     "question": "Based on the provided text, what is an example of a unicellular organism?",
+     "answer": "Algae"
+    },
+    {
+     "question": "How are multicellular organisms different from unicellular organisms?",
+     "answer": "They are made of many cells instead of just one.",
+     "options": [
+      "They are the smallest unit of life.",
+      "They are made of many cells instead of just one.",
+      "They only consist of cell walls.",
+      "They do not contain any organelles."
+     ]
+    },
+    {
+     "options": [
+      "To replace the need for a cell membrane.",
+      "To help the cell function in different ways based on its job.",
+      "To turn unicellular organisms into multicellular ones.",
+      "To act as the smallest unit of life."
+     ],
+     "answer": "To help the cell function in different ways based on its job.",
+     "question": "What is the general role of organelles within a cell?"
+    },
+    {
+     "answer": "Cell membrane",
+     "question": "Which organelle is specifically mentioned as a focus for this lesson alongside the nucleus and mitochondria?",
+     "options": [
+      "Cytoplasm",
+      "Ribosome",
+      "Cell membrane",
+      "Chloroplast"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "lOvjypadmo0q8YMjg1uL",
+  "id": 85,
+  "title": "Seed Germination",
+  "description": "",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "What is the specific scientific term used in the text to describe the process of seeds sprouting?",
+     "answer": "Germination",
+     "options": [
+      "Photosynthesis",
+      "Germination",
+      "Transpiration",
+      "Pollination"
+     ]
+    },
+    {
+     "options": [
+      "As adaptations to survive in varying environmental conditions",
+      "To ensure they only grow in ideal conditions",
+      "To decrease the need for seed germination",
+      "To prevent animals from interacting with the plant"
+     ],
+     "answer": "As adaptations to survive in varying environmental conditions",
+     "question": "According to the notebook, why do plants utilize different structures like leaves, roots, and flowers?"
+    },
+    {
+     "options": [
+      "How do humans genetically modify seeds for food?",
+      "How many seeds can a single fruit produce?",
+      "How do animals affect plant growth and development?",
+      "What is the chemical composition of plant roots?"
+     ],
+     "question": "Which of the following is listed as an investigation question regarding the external factors affecting plants?",
+     "answer": "How do animals affect plant growth and development?"
+    },
+    {
+     "answer": "False",
+     "options": [
+      "True",
+      "False"
+     ],
+     "question": "True or False: According to the background information, plants are only able to germinate under one specific set of ideal conditions."
+    },
+    {
+     "question": "Which plant structure is identified in the text as being commonly covered by fruits?",
+     "options": [
+      "Roots",
+      "Flowers",
+      "Seeds",
+      "Leaves"
+     ],
+     "answer": "Seeds"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "1sFyyypWA6CQIG74RPPf",
+  "id": 89,
+  "title": "What are Heat Islands",
+  "description": "Learn how surfaces like concrete and grass can influence temperature and create heat islands.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "Fluctuating temperatures that follow seasonal patterns only",
+      "Extreme nighttime temperatures with lower daytime peaks",
+      "Higher daytime temperatures and reduced nighttime cooling",
+      "Consistently low temperatures caused by increased energy costs"
+     ],
+     "question": "Based on the text, what are the primary temperature-related characteristics of a heat island?",
+     "answer": "Higher daytime temperatures and reduced nighttime cooling"
+    },
+    {
+     "options": [
+      "Increased migration to urban centers",
+      "Reduced need for nighttime shelter",
+      "A total elimination of greenhouse gas emissions",
+      "Heat-related illness and mortality"
+     ],
+     "question": "Which impact of heat islands affects both human and animal populations according to the source?",
+     "answer": "Heat-related illness and mortality"
+    },
+    {
+     "answer": "Secondary impacts on weather patterns",
+     "options": [
+      "Secondary impacts on weather patterns",
+      "Stabilization of the global climate",
+      "Lowering of overall energy consumption",
+      "Reduction in local air pollution"
+     ],
+     "question": "What is mentioned as a secondary impact of heat islands on the environment?"
+    },
+    {
+     "answer": "A thermometer and a stopwatch",
+     "question": "If a student does not have a PocketLab Voyager, what alternative tool is suggested for the hands-on investigation?",
+     "options": [
+      "A thermometer and a stopwatch",
+      "A barometer and a compass",
+      "An infrared satellite map",
+      "A PH meter and litmus paper"
+     ]
+    },
+    {
+     "question": "According to the background information, what is happening to heat-related events as extreme weather becomes more 'normal'?",
+     "answer": "They are increasing in frequency.",
+     "options": [
+      "They are staying at consistent historical levels.",
+      "They only occur during the daytime now.",
+      "They are increasing in frequency.",
+      "They are being eliminated by climate change."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "X06TVqf37pwlsJBalu4X",
+  "id": 92,
+  "title": "Conservation of Momentum",
+  "description": "Investigate what happens to momentum when objects collide.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "answer": "To ensure the carts stick together upon impact.",
+     "options": [
+      "To ensure the carts stick together upon impact.",
+      "To create a repulsive force that prevents the carts from touching.",
+      "To increase the friction between the cart wheels and the track.",
+      "To measure the magnetic field strength during the collision."
+     ],
+     "question": "In the context of the TeacherGeek Sailcart lab, what is the primary purpose of using the two magnets?"
+    },
+    {
+     "options": [
+      "The momentum remains the same because velocity is constant.",
+      "The momentum becomes zero because the weight acts as an anchor.",
+      "The momentum decreases because the cart is harder to move.",
+      "The momentum increases proportionally with the added mass."
+     ],
+     "question": "The materials list includes a scale measuring in grams. If a 150 g weight is added to a cart, how does this affect the cart's momentum if its velocity remains constant?",
+     "answer": "The momentum increases proportionally with the added mass."
+    },
+    {
+     "question": "What is the function of the PocketLab Voyager in this conservation of momentum experiment?",
+     "options": [
+      "To capture real-time data such as velocity or acceleration during the collision.",
+      "To act as the primary weight (ram) for the collision.",
+      "To remotely control the steering of the carts.",
+      "To provide the structural frame for the Sailcart."
+     ],
+     "answer": "To capture real-time data such as velocity or acceleration during the collision."
+    },
+    {
+     "options": [
+      "Small differences in mass, including the sensor and tape, affect the momentum calculation.",
+      "The carts lose mass during the collision due to the impact force.",
+      "The scale is required to calibrate the PocketLab's internal clock.",
+      "The grams must be converted to Newtons for the conservation of momentum law to work."
+     ],
+     "question": "Why is it important to use a scale to measure the mass of the carts in grams rather than just assuming they are identical?",
+     "answer": "Small differences in mass, including the sensor and tape, affect the momentum calculation."
+    },
+    {
+     "question": "What role does 'Tape' play in the materials list for building the TeacherGeek carts?",
+     "answer": "It is used to secure the weights and the PocketLab Voyager to the cart frame.",
+     "options": [
+      "It acts as a spring to make the collisions elastic.",
+      "It is used to secure the weights and the PocketLab Voyager to the cart frame.",
+      "It is used to measure the length of the track.",
+      "It is used to create a low-friction surface on the wheels."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "docId": "cT7QoQiRVKUPeUW7fVAq",
+  "id": 93,
+  "title": "Investigating Thermal Energy Transfer",
+  "description": "Investigate how temperature changes when thermal energy is exchanged between substances.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "In the context of this investigation, what is the primary dependent variable being measured?",
+     "answer": "The final temperature of the mixture",
+     "options": [
+      "The final temperature of the mixture",
+      "The type of container used for the mixture",
+      "The room temperature during the experiment",
+      "The volume of cold water added"
+     ]
+    },
+    {
+     "options": [
+      "To standardize the amount of cold water relative to the size of the whole mixture for comparison.",
+      "To measure the speed at which the water was poured.",
+      "To determine the chemical purity of the water used.",
+      "To ensure that the hot water is exactly twice the volume of the cold water."
+     ],
+     "answer": "To standardize the amount of cold water relative to the size of the whole mixture for comparison.",
+     "question": "What is the purpose of calculating the 'proportion of cold water added to the total volume'?"
+    },
+    {
+     "question": "In the lesson objective regarding 'scientific reasoning,' what are students expected to explain?",
+     "answer": "How the gathered evidence supports their claim about temperature change.",
+     "options": [
+      "How to fix a broken PocketLab sensor.",
+      "Why they chose specific teammates for group work.",
+      "The history of the Celsius temperature scale.",
+      "How the gathered evidence supports their claim about temperature change."
+     ]
+    },
+    {
+     "options": [
+      "The mass of cold water added has no effect on the final temperature if the hot water is boiling.",
+      "As the mass of cold water increases, the final temperature of the mixture increases.",
+      "The change in temperature is only dependent on the initial temperature of the cold water, not its mass.",
+      "As the mass of cold water increases, the temperature of the hot water decreases more significantly."
+     ],
+     "question": "Which of the following describes the relationship between the mass of cold water added and the change in temperature of the hot water?",
+     "answer": "As the mass of cold water increases, the temperature of the hot water decreases more significantly."
+    },
+    {
+     "answer": "Evidence gathered in the lab and scientific reasoning",
+     "options": [
+      "Evidence gathered in the lab and scientific reasoning",
+      "A summary of the lesson objectives",
+      "A list of the materials used in the investigation",
+      "Only a table of raw data from the PocketLab sensor"
+     ],
+     "question": "A student concludes that adding more cold water causes a larger drop in the final temperature. According to the lesson objectives, what must the student provide to support this claim?"
+    }
+   ]
+  }
+ },
+ {
+  "docId": "fA6DL9JDhMlZNOb0g6xl",
+  "id": 93,
+  "title": "Forces & Motion",
+  "description": "Investigate how wind can affect a car's motion.",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "question": "In this experiment, which component is used to collect and transmit real-time motion data for analysis?",
+     "answer": "PocketLab Voyager",
+     "options": [
+      "The Fan",
+      "The CloudLab software only",
+      "TeacherGeek Sailcart Kit",
+      "PocketLab Voyager"
+     ]
+    },
+    {
+     "answer": "They allow for the construction and modification of different sail designs from paper.",
+     "question": "What role do the scissors and tape play in the procedural setup of the TeacherGeek Sailcar lab?",
+     "options": [
+      "They are required to secure the fan to the laboratory table.",
+      "They are used to recalibrate the PocketLab Voyager's internal sensors.",
+      "They are used to cut the wheels of the sailcart to reduce friction.",
+      "They allow for the construction and modification of different sail designs from paper."
+     ]
+    },
+    {
+     "options": [
+      "Velocity (v)",
+      "The color of the paper sail",
+      "The number of students in the group",
+      "The distance from the fan to the wall"
+     ],
+     "question": "Which of the following is a dependent variable that the PocketLab would measure to show the impact of drag force?",
+     "answer": "Velocity (v)"
+    },
+    {
+     "question": "In the context of the Sailcar, why is it important to use a fan in this specific lab?",
+     "answer": "To provide a consistent and controllable source of moving air.",
+     "options": [
+      "To keep the PocketLab Voyager cool so it doesn't overheat.",
+      "To provide a consistent and controllable source of moving air.",
+      "To reduce the air pressure in the room so the car can move faster.",
+      "To blow the paper sails away after each measurement is complete."
+     ]
+    },
+    {
+     "options": [
+      "True",
+      "False"
+     ],
+     "answer": "True",
+     "question": "True or False: The PocketLab Voyager must be physically attached to the TeacherGeek Sailcart to accurately measure its motion during the experiment."
+    }
+   ]
+  }
+ },
+ {
+  "docId": "CQsORJiqjLv57gXaCUCu",
+  "id": 94,
+  "title": "Half Atwood Machine",
+  "description": "",
+  "activities": [],
+  "quiz": {
+   "questions": [
+    {
+     "options": [
+      "Solar Powered Rover",
+      "Steam Powered Tractor",
+      "Propeller Driven Plane",
+      "Electric Race Car"
+     ],
+     "question": "Which of the following TeacherGeek car models is explicitly mentioned as compatible for use with the Half Atwood Machine?",
+     "answer": "Electric Race Car"
+    },
+    {
+     "question": "To ensure the PocketLab and CloudLab interfaces function correctly, which browser setting must be enabled?",
+     "options": [
+      "Adobe Flash Player",
+      "Pop-up Windows",
+      "Javascript",
+      "Cookies"
+     ],
+     "answer": "Javascript"
+    },
+    {
+     "answer": "Sail Car",
+     "question": "Which car model completes the list of three compatible TeacherGeek vehicles: Electric Race Car, Rubber Band Racer, and the...",
+     "options": [
+      "Sail Car",
+      "Friction Powered Kart",
+      "Mouse Trap Racer",
+      "Balloon Car"
+     ]
+    },
+    {
+     "question": "True or False: The lab can only be performed using a pre-assembled, commercial Half Atwood's Machine.",
+     "answer": "False",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "answer": "Order separate components",
+     "question": "If a user does not have a complete MakerCart, how can they obtain the necessary components for the Half Atwood Machine?",
+     "options": [
+      "Use household items exclusively",
+      "The machine cannot be built without a MakerCart",
+      "Order separate components",
+      "Download 3D printable files"
+     ]
+    }
+   ]
+  }
+ }
+]

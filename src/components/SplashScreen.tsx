@@ -1,6 +1,7 @@
 // src/components/SplashScreen.tsx
 // Animated loading screen shown when the website first opens:
 // a rocket blasts off through twinkling stars while a progress bar fills up.
+import { asset } from "@/lib/env";
 import { useEffect, useMemo, useState } from "react";
 
 const FUN_FACTS = [
@@ -93,7 +94,7 @@ export default function SplashScreen({ ready, onDone }: { ready: boolean; onDone
         </svg>
       </div>
 
-      <img src="/assets/logo_stemxplorer_white.png" alt="STEMXPLORE" className="w-48 sm:w-60 mt-6 animate-pop-in" />
+      <img src={asset(asset("/assets/logo_stemxplorer_white.png"))} alt="STEMXPLORE" className="w-48 sm:w-60 mt-6 animate-pop-in" />
 
       {/* progress bar */}
       <div className="mt-6 w-56 sm:w-72 h-3 rounded-full bg-white/20 overflow-hidden">

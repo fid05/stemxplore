@@ -1,3 +1,4 @@
+import { asset } from "@/lib/env";
 import { LogOutIcon, UserIcon } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "../ui/avatar";
 import {
@@ -73,7 +74,7 @@ export default function AvatarMenu() {
     <DropdownMenu>
       <DropdownMenuTrigger>
         <Avatar className="w-10 h-10 cursor-pointer ring-2 ring-white">
-          <AvatarImage src={avatarUrl || "/user-avatar.webp"} alt="Profile" className="object-cover" />
+          <AvatarImage src={avatarUrl || asset("/user-avatar.webp")} alt="Profile" className="object-cover" />
           <AvatarFallback className="bg-shiraz-400 text-white select-none">
             U
           </AvatarFallback>

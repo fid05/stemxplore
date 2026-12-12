@@ -14,6 +14,8 @@ import { Link } from "react-router-dom";
 import { useParams, useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { firestore } from "@/lib/firebase";
+import { IS_DEMO } from "@/lib/env";
+import { Film, Presentation } from "lucide-react";
 import { collection, getDocs, limit, query, where } from "firebase/firestore";
 
 export default function Module() {
@@ -88,8 +90,17 @@ export default function Module() {
           {/* Video / Office File */}
           <div className="video rounded-2xl bg-gray-200 h-64 sm:h-96 md:h-128">
             {!fileUrl && (
-              <div className="h-full w-full flex items-center justify-center text-gray-500">
-                Loading file...
+              <div className="h-full w-full flex flex-col gap-2 items-center justify-center text-gray-500 px-6 text-center">
+                {module ? (
+                  <>
+                    <Film className="w-10 h-10 text-gray-400" />
+                    {IS_DEMO
+                      ? "Video lessons are part of the full version. You can still read about the module and take its quiz below."
+                      : "No video for this module."}
+                  </>
+                ) : (
+                  "Loading file..."
+                )}
               </div>
             )}
             {fileUrl && isVideo && (
@@ -158,8 +169,15 @@ export default function Module() {
             <div className="rounded-xl bg-gray-100 h-[400px] sm:h-[500px] md:h-150">
               {/* Loading state */}
               {!slidesUrl && (
-                <div className="h-full w-full flex items-center justify-center text-gray-500">
-                  Loading slides...
+                <div className="h-full w-full flex flex-col gap-2 items-center justify-center text-gray-500 px-6 text-center">
+                  {module ? (
+                    <>
+                      <Presentation className="w-10 h-10 text-gray-400" />
+                      {IS_DEMO ? "Slides are part of the full version." : "No slides for this module."}
+                    </>
+                  ) : (
+                    "Loading slides..."
+                  )}
                 </div>
               )}
 

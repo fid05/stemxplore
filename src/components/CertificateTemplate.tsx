@@ -1,3 +1,4 @@
+import { asset } from "@/lib/env";
 interface CertificateTemplateProps {
   displayName: string;
   school: string;
@@ -46,7 +47,7 @@ export default function CertificateTemplate({
             PROJECT CHAMPION
           </div>
           <img
-            src="/certificate/partner-logo-1.jpg"
+            src={asset(asset("/certificate/partner-logo-1.jpg"))}
             alt="Partner"
             crossOrigin="anonymous"
             style={{ height: 150, objectFit: "contain", transform: "translateX(15px) translateY(-12px)" }}
@@ -65,7 +66,7 @@ export default function CertificateTemplate({
             IN COLLABORATION WITH
           </div>
           <img
-            src="/certificate/partner-logo-2.png"
+            src={asset(asset("/certificate/partner-logo-2.png"))}
             alt="Partner"
             crossOrigin="anonymous"
             style={{ height: 62, objectFit: "contain", transform: "translateX(80px) translateY(27px)" }}
@@ -137,7 +138,7 @@ export default function CertificateTemplate({
       >
         <div style={{ textAlign: "center", width: "46%" }}>
           <img
-            src="/certificate/signature-1.png"
+            src={asset(asset("/certificate/signature-1.png"))}
             alt="Signature"
             crossOrigin="anonymous"
             // Signature images are not in the public repo; leave the space blank if missing.
@@ -158,7 +159,7 @@ export default function CertificateTemplate({
 
         <div style={{ textAlign: "center", width: "46%" }}>
           <img
-            src="/certificate/signature-2.png"
+            src={asset(asset("/certificate/signature-2.png"))}
             alt="Signature"
             crossOrigin="anonymous"
             // Signature images are not in the public repo; leave the space blank if missing.
